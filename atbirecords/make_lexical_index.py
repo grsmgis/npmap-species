@@ -7,11 +7,11 @@ import csv
 
 value_list = []
 encountered = {}
-csvfile = open('atbifile.csv', 'r')
+csvfile = open('ATBI_records.csv', 'rb')
 csvreader = csv.reader(csvfile)
 next(csvreader)
 for line in csvreader:
-    if len(line) != 7:
+    if len(line) != 8:
         sys.stderr.write('error: invalid CSV file\n')
         exit(1)
     else:
